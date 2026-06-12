@@ -15,6 +15,7 @@ public class PalioPrototype extends CarroPrototype{
     }
     @Override
     public CarroPrototype clonar() {
-        return new FiestaPrototype(this);
+        //return new FiestaPrototype(this);
+        return null;
     }
 }
